@@ -12,12 +12,42 @@
 
 Elements puts all 118 elements in your pocket: detailed profiles, 3,557 isotope records and 121 credited photographs, a table you can colour by any property, compare and trend tools, a molar mass calculator, 3D orbitals, quizzes, flashcards and a table puzzle. It works offline and asks for no permissions at all.
 
-- All 118 elements with detailed profiles, 3,557 isotope records and 121 credited photographs
-- Interactive periodic table with property colouring, trends, a temperature slider and discovery timeline
-- Compare up to four elements, a molar mass calculator, a unit converter and common compounds
-- 3D orbital viewer, atomic shell diagrams and the people behind the discoveries
-- Quizzes, flashcards with spaced review, and a periodic-table puzzle
-- No permissions at all: no internet, no adverts, no tracking
+### The encyclopaedia
+
+- **All 118 elements:** A full profile for each: physical and atomic properties, electron configuration and shells, discovery, uses, abundance and notes on uncertain values.
+- **3,557 isotope records:** Every known isotope's evaluated ground-state status, from NUBASE2020.
+- **121 photographs:** Real specimens, each credited with its source and licence.
+- **Search by property:** Find elements by name or symbol, or combine conditions such as density > 2; melting point < 400.
+- **Favourites and notes:** Star elements and keep your own notes on them, stored only on your phone.
+
+### The periodic table
+
+- **Colour by property:** Families, states, density, melting point and more, with a full colour legend.
+- **Temperature slider:** Watch elements melt and boil as you change the temperature, in Celsius, Fahrenheit or Kelvin.
+- **Discovery history:** See the table as it stood in any year, and the people behind each discovery.
+- **Phones and tablets:** Fits the whole table on screen, zooms and pans smoothly, and on tablets shows the table and an element side by side.
+
+### The workbench
+
+- **Compare elements:** Up to four elements side by side, property by property.
+- **Trends:** Graph any property across the table to see the patterns.
+- **Molar mass calculator:** Handles nested brackets, square brackets and hydrates such as CuSO₄·5H₂O.
+- **Unit converter:** Temperature, density, pressure and energy, with scientific notation.
+- **Common compounds:** Representative molecules and ionic compounds to explore.
+- **3D orbitals:** Rotating orbital shapes and atomic shell diagrams, clearly labelled as teaching models.
+
+### The learning studio
+
+- **Adaptive quizzes:** Questions made from the element data at four levels, from Beginner to Expert, with no repeats back to back.
+- **Flashcards:** Spaced review brings each card back when it is due.
+- **Table puzzle:** Rebuild the periodic table, all 118 elements, with the families as a clue.
+- **Mastery tracking:** See your progress, streaks and weakest topics.
+
+### Made for you
+
+- **Three themes:** Midnight, AMOLED and Light.
+- **Easy to read:** Larger text sizes, a colour-blind palette and a reduced-motion setting.
+- **Advanced properties:** Switch on extra scientific detail when you want it.
 
 ## Download the Elements APK
 
